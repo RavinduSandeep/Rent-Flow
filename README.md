@@ -13,12 +13,27 @@ QR scanning and damage/return photos.
 
 ---
 
-## Quick start
+## Run it locally (clone & start in 3 steps)
+
+You only need **[Node.js](https://nodejs.org) 18+** installed (this was built on Node 24). No database or cloud account is required — it runs entirely in your browser.
 
 ```bash
+# 1. Clone the repo
+git clone https://github.com/RavinduSandeep/Rent-Flow.git
+cd Rent-Flow
+
+# 2. Install dependencies
 npm install
-npm run dev        # http://localhost:5173
+
+# 3. Start the app
+npm run dev
 ```
+
+Then open **http://localhost:5173** in your browser and sign in with `admin` / `admin123`.
+
+To try it on your **phone/tablet** (same Wi-Fi): run `npm run dev -- --host` and open the `Network:` URL it prints (e.g. `http://192.168.x.x:5173`).
+
+> Tip: the app seeds demo data on first load and stores everything in your browser (IndexedDB). To reset to a clean state, open DevTools → Application → IndexedDB → delete the `rentflow` database, then refresh.
 
 The database seeds itself on first load with settings, a demo bilingual catalog, one
 customer and four demo users.
